@@ -19,4 +19,8 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 - **Actin Technologies:** Built React interfaces, integrated REST APIs, and worked with SQL and Azure DevOps during a full-stack internship.
 - **UST:** Implemented and evaluated deep-learning models for written and C-programming assessments during an ML internship.
 
+## Open-source contributions
+
+- [vintagelog #57](https://github.com/javadzareei/vintagelog/pull/57) (open for review): Replaced a timestamp overflow traceback with a clear CLI error and added regression tests for both date limits.
+
 I’m open to early-career software, backend, and applied AI roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/vedantaware2005/).
