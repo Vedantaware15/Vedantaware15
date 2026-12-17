@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Vedantaware15/Vedantaware15/blob/main/sisyphus-header.png?raw=true" width="100%" alt="Sisyphus on a dark hillside. One must imagine Sisyphus happy. Albert Camus, The Myth of Sisyphus.">
+  <img src="https://github.com/Vedantaware15/Vedantaware15/blob/main/sisyphus-full-quote.png?raw=true" width="100%" alt="Sisyphus pushes a boulder uphill. The struggle itself towards the heights is enough to fill a man’s heart. One must imagine Sisyphus happy. Albert Camus, The Myth of Sisyphus.">
 </p>
 
 # Hi, I’m Vedant Aware
