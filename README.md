@@ -9,11 +9,6 @@ A full-stack prototype that triages inbound email. It starts with fast rules, re
 
 **Stack:** Python, FastAPI, LangGraph, PostgreSQL/pgvector, ChromaDB, React, Docker.
 
-### [Weather Assistant](https://github.com/Vedantaware15/sanchai-weather-llm-appVedant)
-A smaller project that sends natural-language weather questions through a FastAPI backend and a LangChain agent that calls a weather tool.
-
-**Stack:** Python, FastAPI, LangChain.
-
 ### Research Paper Q&A and IEEE Drafting
 A project that retrieves relevant passages from uploaded research papers for Q&A and literature review, then exports editable drafts.
 
