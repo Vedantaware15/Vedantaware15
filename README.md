@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/Vedantaware15/Vedantaware15/blob/main/sisyphus-header.png?raw=true" width="100%" alt="Sisyphus on a dark hillside. One must imagine Sisyphus happy. Albert Camus, The Myth of Sisyphus.">
+</p>
+
 # Hi, I’m Vedant Aware
 
 I'm a Computer Science (AI) graduate in Pune. I build Python backends and AI applications, with a particular interest in retrieval, agent workflows, and the tests that make them reliable.
@@ -26,7 +30,3 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 **Research:** [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/382571492230885)
 
 I’m open to early-career software, backend, and applied AI roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/vedantaware2005/).
-
-<p align="center">
-  <img src="https://github.com/Vedantaware15/Vedantaware15/blob/main/sisyphus.png?raw=true" width="420" alt="Sisyphus pushing a boulder uphill beside a quote attributed to Albert Camus">
-</p>
