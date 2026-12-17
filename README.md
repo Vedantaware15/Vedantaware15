@@ -26,3 +26,7 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 **Research:** [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/382571492230885)
 
 I’m open to early-career software, backend, and applied AI roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/vedantaware2005/).
+
+<p align="center">
+  <img src="https://github.com/Vedantaware15/Vedantaware15/blob/main/sisyphus.png?raw=true" width="420" alt="Sisyphus pushing a boulder uphill beside a quote attributed to Albert Camus">
+</p>
