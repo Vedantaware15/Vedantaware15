@@ -23,4 +23,6 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 
 - [vintagelog #57](https://github.com/javadzareei/vintagelog/pull/57) (open for review): Replaced a timestamp overflow traceback with a clear CLI error and added regression tests for both date limits.
 
+**Research:** [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/382571492230885)
+
 I’m open to early-career software, backend, and applied AI roles. Connect with me on [LinkedIn](https://www.linkedin.com/in/vedantaware2005/).
