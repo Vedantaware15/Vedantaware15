@@ -29,7 +29,7 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 - [Mutiny #212](https://github.com/CodewithJha/mutiny/pull/212) (merged): Added a CLI command comparing regression reports by regression and rule ID, preserving missing and skipped cases.
 - [vintagelog #101](https://github.com/javadzareei/vintagelog/pull/101) (merged): Documented Worker pull limits, clarified pagination errors and added boundary tests.
 - [vintagelog #57](https://github.com/javadzareei/vintagelog/pull/57) (merged): Replaced a timestamp overflow traceback with a clear CLI error and added regression tests for both date limits.
-- [vintagelog #103](https://github.com/javadzareei/vintagelog/pull/103) (open for review): Preserves validated runs on capped pulls and resumes backlog processing without losing saved progress.
+- [vintagelog #103](https://github.com/javadzareei/vintagelog/pull/103) (merged): Preserves validated runs on capped pulls and resumes backlog processing without losing saved progress.
 
 **Research:** [IEEE Xplore author profile](https://ieeexplore.ieee.org/author/382571492230885)
 
