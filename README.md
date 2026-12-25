@@ -26,6 +26,7 @@ A project that retrieves relevant passages from uploaded research papers for Q&A
 ## Open-source contributions
 
 - [Agentest #1286](https://github.com/srpadmanabhuni/agentest/pull/1286) (merged): Added an offline Letta message import adapter with tool-call correlation, fixtures and tests.
+- [Agentest #1187](https://github.com/srpadmanabhuni/agentest/pull/1187) (merged): Added offline pass/fail trace fixtures for Tamil round-trip refusal stability with regression coverage.
 - [Mutiny #212](https://github.com/CodewithJha/mutiny/pull/212) (merged): Added a CLI command comparing regression reports by regression and rule ID, preserving missing and skipped cases.
 - [vintagelog #101](https://github.com/javadzareei/vintagelog/pull/101) (merged): Documented Worker pull limits, clarified pagination errors and added boundary tests.
 - [vintagelog #57](https://github.com/javadzareei/vintagelog/pull/57) (merged): Replaced a timestamp overflow traceback with a clear CLI error and added regression tests for both date limits.
